@@ -16,7 +16,7 @@ print(b)
 ```
 
 ## Output
-![image](https://github.com/user-attachments/assets/46c885d6-3cb6-4006-b3be-08d97d86236d)
+<img width="377" height="212" alt="image" src="https://github.com/user-attachments/assets/5c722b5d-ea42-4bee-8c2c-ff6cc3ace0b0" />
 
 
 ## Result
