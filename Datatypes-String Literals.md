@@ -14,7 +14,8 @@ men_stepped_on_the_moon=input()
 print(men_stepped_on_the_moon)
 ```
 ## Output
-![image](https://github.com/user-attachments/assets/4f908af4-3ede-436b-ab3a-ce1aa9a7adc4)
+<img width="402" height="172" alt="image" src="https://github.com/user-attachments/assets/061a9874-6310-4571-a65a-0285258c5977" />
+
 
 
 ## Result
