@@ -27,7 +27,8 @@ print("d:",d)
 ```
 
 ## Output
-![image](https://github.com/user-attachments/assets/4e1aea27-61fc-40e3-8f69-7c83009d3c48)
+<img width="422" height="275" alt="image" src="https://github.com/user-attachments/assets/6fbe74f8-9906-4190-a11b-72e9e35d3b7e" />
+
 
 ## Result
 Thus,the PPython program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False` is created successfully.
