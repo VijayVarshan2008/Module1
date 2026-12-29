@@ -25,7 +25,8 @@ else:
 
 ## Output
 
-<img width="1307" height="745" alt="image" src="https://github.com/user-attachments/assets/0c784c9b-7e58-4a5f-aaa3-7ca6489a92cf" />
+<img width="442" height="252" alt="image" src="https://github.com/user-attachments/assets/b310178a-daf1-425f-808f-daa060de9532" />
+
 
 ## Result
  Thus,the Python program to check whether the given number is **even** or **odd** using `if...else` statements is created successfully. 
